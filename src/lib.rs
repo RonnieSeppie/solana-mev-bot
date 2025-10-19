@@ -7,6 +7,11 @@ pub mod data;
 
 use std::env;
 
+// Expose commonly used items for the SOL/USDC arb binary
+pub use arbitrage::{calc_arb, simulate, types};
+pub use markets::{pools, types as market_types};
+pub use transactions::create_transaction;
+
 mod tests {
     use solana_sdk::pubkey::Pubkey;
 
