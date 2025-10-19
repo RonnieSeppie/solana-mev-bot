@@ -35,7 +35,7 @@ impl RaydiumDEX {
 
         let mut pools_vec = Vec::new();
         
-        let data = fs::read_to_string("src\\markets\\cache\\raydium-markets.json").expect("Error reading file");
+        let data = fs::read_to_string("src/markets/cache/raydium-markets.json").expect("Error reading file");
         let json_value: Root  = serde_json::from_str(&data).unwrap();
 
         
